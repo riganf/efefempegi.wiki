@@ -1,49 +1,49 @@
 # Latest Autobuilds
 
-[linux64-gpl-4.4](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n4.4.4-89-g25841e4f90-linux64-gpl-4.4.tar.xz)
+[linux64-gpl-4.4](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n4.4.4-89-g25841e4f90-linux64-gpl-4.4.tar.xz)
 
-[linux64-gpl-5.1](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n5.1.4-1-gae14d9c06b-linux64-gpl-5.1.tar.xz)
+[linux64-gpl-5.1](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n5.1.4-1-gae14d9c06b-linux64-gpl-5.1.tar.xz)
 
-[linux64-gpl-6.0](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n6.0.1-1-g133069b434-linux64-gpl-6.0.tar.xz)
+[linux64-gpl-6.0](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n6.0.1-1-g133069b434-linux64-gpl-6.0.tar.xz)
 
-[linux64-gpl](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-N-113229-g02d600c568-linux64-gpl.tar.xz)
+[linux64-gpl](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-N-113236-g90bef6390f-linux64-gpl.tar.xz)
 
-[linux64-nonfree-4.4](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n4.4.4-89-g25841e4f90-linux64-nonfree-4.4.tar.xz)
+[linux64-nonfree-4.4](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n4.4.4-89-g25841e4f90-linux64-nonfree-4.4.tar.xz)
 
-[linux64-nonfree-5.1](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n5.1.4-1-gae14d9c06b-linux64-nonfree-5.1.tar.xz)
+[linux64-nonfree-5.1](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n5.1.4-1-gae14d9c06b-linux64-nonfree-5.1.tar.xz)
 
-[linux64-nonfree-6.0](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n6.0.1-1-g133069b434-linux64-nonfree-6.0.tar.xz)
+[linux64-nonfree-6.0](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n6.0.1-1-g133069b434-linux64-nonfree-6.0.tar.xz)
 
-[linux64-nonfree](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-N-113229-g02d600c568-linux64-nonfree.tar.xz)
+[linux64-nonfree](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-N-113236-g90bef6390f-linux64-nonfree.tar.xz)
 
-[linuxarm64-gpl-4.4](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n4.4.4-89-g25841e4f90-linuxarm64-gpl-4.4.tar.xz)
+[linuxarm64-gpl-4.4](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n4.4.4-89-g25841e4f90-linuxarm64-gpl-4.4.tar.xz)
 
-[linuxarm64-gpl-5.1](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n5.1.4-1-gae14d9c06b-linuxarm64-gpl-5.1.tar.xz)
+[linuxarm64-gpl-5.1](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n5.1.4-1-gae14d9c06b-linuxarm64-gpl-5.1.tar.xz)
 
-[linuxarm64-gpl-6.0](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n6.0.1-1-g133069b434-linuxarm64-gpl-6.0.tar.xz)
+[linuxarm64-gpl-6.0](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n6.0.1-1-g133069b434-linuxarm64-gpl-6.0.tar.xz)
 
-[linuxarm64-gpl](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-N-113229-g02d600c568-linuxarm64-gpl.tar.xz)
+[linuxarm64-gpl](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-N-113236-g90bef6390f-linuxarm64-gpl.tar.xz)
 
-[linuxarm64-nonfree-4.4](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n4.4.4-89-g25841e4f90-linuxarm64-nonfree-4.4.tar.xz)
+[linuxarm64-nonfree-4.4](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n4.4.4-89-g25841e4f90-linuxarm64-nonfree-4.4.tar.xz)
 
-[linuxarm64-nonfree-5.1](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n5.1.4-1-gae14d9c06b-linuxarm64-nonfree-5.1.tar.xz)
+[linuxarm64-nonfree-5.1](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n5.1.4-1-gae14d9c06b-linuxarm64-nonfree-5.1.tar.xz)
 
-[linuxarm64-nonfree-6.0](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n6.0.1-1-g133069b434-linuxarm64-nonfree-6.0.tar.xz)
+[linuxarm64-nonfree-6.0](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n6.0.1-1-g133069b434-linuxarm64-nonfree-6.0.tar.xz)
 
-[linuxarm64-nonfree](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-N-113229-g02d600c568-linuxarm64-nonfree.tar.xz)
+[linuxarm64-nonfree](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-N-113236-g90bef6390f-linuxarm64-nonfree.tar.xz)
 
-[win64-gpl-4.4](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n4.4.4-89-g25841e4f90-win64-gpl-4.4.zip)
+[win64-gpl-4.4](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n4.4.4-89-g25841e4f90-win64-gpl-4.4.zip)
 
-[win64-gpl-5.1](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n5.1.4-1-gae14d9c06b-win64-gpl-5.1.zip)
+[win64-gpl-5.1](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n5.1.4-1-gae14d9c06b-win64-gpl-5.1.zip)
 
-[win64-gpl-6.0](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n6.0.1-1-g133069b434-win64-gpl-6.0.zip)
+[win64-gpl-6.0](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n6.0.1-1-g133069b434-win64-gpl-6.0.zip)
 
-[win64-gpl](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-N-113229-g02d600c568-win64-gpl.zip)
+[win64-gpl](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-N-113236-g90bef6390f-win64-gpl.zip)
 
-[win64-nonfree-4.4](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n4.4.4-89-g25841e4f90-win64-nonfree-4.4.zip)
+[win64-nonfree-4.4](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n4.4.4-89-g25841e4f90-win64-nonfree-4.4.zip)
 
-[win64-nonfree-5.1](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n5.1.4-1-gae14d9c06b-win64-nonfree-5.1.zip)
+[win64-nonfree-5.1](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n5.1.4-1-gae14d9c06b-win64-nonfree-5.1.zip)
 
-[win64-nonfree-6.0](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-n6.0.1-1-g133069b434-win64-nonfree-6.0.zip)
+[win64-nonfree-6.0](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-n6.0.1-1-g133069b434-win64-nonfree-6.0.zip)
 
-[win64-nonfree](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-07-02-11/ffmpeg-N-113229-g02d600c568-win64-nonfree.zip)
+[win64-nonfree](https://github.com/riganf/efefempegi/releases/download/autobuild-2024-01-08-02-03/ffmpeg-N-113236-g90bef6390f-win64-nonfree.zip)
